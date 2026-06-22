@@ -1,4 +1,4 @@
-# Neon Drip Forge
+# Neon Drip
 
 Marketing site for **Neon Drip** — a premium digital agency focused on high-converting landing pages, SaaS products, and web experiences.
 
